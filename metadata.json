@@ -1,0 +1,6 @@
+{
+  "name": "PulseClick",
+  "description": "Aplicativo de autoclick para tablet com modos de alvo único, sequência multiponto e deslize, botão flutuante expansível, visual gamer neon escuro e biblioteca local de perfis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

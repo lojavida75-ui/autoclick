@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">PulseClick</string>
+    <string name="accessibility_service_label">PulseClick Motor de Toques</string>
+    <string name="accessibility_service_description">Permite que o PulseClick execute toques e deslizes automatizados configurados por você e exiba o botão flutuante sobre a tela do tablet. O aplicativo não lê nem coleta o conteúdo de outros aplicativos.</string>
+
+    <!-- Navigation -->
+    <string name="nav_cockpit">Painel</string>
+    <string name="nav_profiles">Perfis</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Accessibility Status -->
+    <string name="status_service_active">MOTOR ATIVO</string>
+    <string name="status_service_inactive">ACESSIBILIDADE PENDENTE</string>
+    <string name="accessibility_card_title">Ativar Motor de Acessibilidade</string>
+    <string name="accessibility_card_body">Para clicar e deslizar sobre jogos ou outros apps no tablet, ative o serviço PulseClick nas configurações de Acessibilidade do Android. Nenhuma informação da tela é lida.</string>
+    <string name="btn_open_accessibility">Abrir Acessibilidade</string>
+    <string name="accessibility_ready_subtitle">Pronto para disparar gestos e exibir o botão flutuante.</string>
+
+    <!-- Modes -->
+    <string name="mode_section_title">Modo de Automação</string>
+    <string name="mode_single">Alvo Único</string>
+    <string name="mode_single_desc">Toque contínuo ou longo em um ponto fixo</string>
+    <string name="mode_multi">Multiponto</string>
+    <string name="mode_multi_desc">Sequência ordenada de múltiplos alvos</string>
+    <string name="mode_swipe">Deslize</string>
+    <string name="mode_swipe_desc">Gestos vetoriais direcionais A → B</string>
+
+    <!-- Controls & Actions -->
+    <string name="btn_activate_hud">Ativar Botão Flutuante</string>
+    <string name="btn_deactivate_hud">Desativar Flutuante</string>
+    <string name="btn_save_profile">Salvar Perfil</string>
+    <string name="btn_add_tap">+ Toque</string>
+    <string name="btn_add_swipe">+ Deslize</string>
+    <string name="btn_test_sequence">Simular Fluxo</string>
+    <string name="btn_stop_simulation">Parar Simulação</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Biblioteca de Perfis</string>
+    <string name="profiles_search_hint">Buscar perfil por nome...</string>
+    <string name="profiles_empty_title">Nenhum perfil salvo</string>
+    <string name="profiles_empty_desc">Configure seus pontos no Painel e salve como favorito para abrir com um toque pelo atalho rápido.</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_favorites">Favoritos</string>
+
+    <!-- Categories -->
+    <string name="cat_rpg">RPG</string>
+    <string name="cat_idle">Jogos</string>
+    <string name="cat_action">Ação</string>
+    <string name="cat_productivity">Produtividade</string>
+    <string name="cat_custom">Personalizado</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes do Flutuante e Motor</string>
+</resources>
